@@ -1,0 +1,9 @@
+.footer{
+    background: #ae0c0c;;
+    position: sticky;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 20px;
+    text-align: center;
+}
